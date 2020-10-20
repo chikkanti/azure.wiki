@@ -1,2 +1,2 @@
 Welcome to the azure wiki!
-Ok
+Ok editing
